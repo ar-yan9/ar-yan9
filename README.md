@@ -1,3 +1,5 @@
+<div align="center">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
@@ -8,10 +10,12 @@
 
 I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/ML and full-stack development. Incoming Associate System Engineer at IBM.
 
-## Cybersecurity
+<!-- Matrix Background Animation -->
+[![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)](https://www.youtube.com/watch?v=SDkAGkd4NLc)
 
+## Cybersecurity
 - **PCAP Investigation Workbench**: a Python tool for sliding-window TCP port-scan detection in offline captures, with research in progress
-- **[SCT_CS_ALL](https://github.com/ar-yan9/SCT_CS_ALL)**: a collection of security tools in JavaScript and Python
+- **[SCT_CS_ALL](https://github.com/ar-yan9/security-toolkit)**: a collection of security tools in JavaScript and Python
 - Cybersecurity internship at SkillCraft Technologies
 - Tata Cybersecurity Analyst job simulation (Forage, IAM focus)
 
@@ -20,7 +24,7 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
 | Project | What it does |
 |---|---|
 | [PCAP Investigation Workbench](https://github.com/ar-yan9/pcap-workbench) | Python tool for sliding-window TCP port-scan detection in offline captures (research in progress) |
-| [SCT_CS_ALL](https://github.com/ar-yan9/SCT_CS_ALL) | Security tools in JavaScript and Python |
+| [SCT_CS_ALL](https://github.com/ar-yan9/security-toolkit) | Security tools in JavaScript and Python |
 | AgroScan | Drone agriculture detection web app |
 | Fire & Smoke Detection | HSV filter, ResNet18 and BiLSTM pipeline (in progress) |
 | Delivery Route Visualizer | Dijkstra variants on OpenStreetMap data |
@@ -32,16 +36,16 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 
 **AI/ML and data**<br>
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-8A6D00?style=for-the-badge&logo=databricks&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-8A6D00?style=for-the-badge&logoColor=white)
 
 **Web and databases**<br>
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F766E?style=for-the-badge&logo=tailwindcss&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-3F8F3A?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white&v=2) ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0F766E?style=for-the-badge&logo=tailwindcss&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-3F8F3A?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-00618A?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 
 **Cloud and tools**<br>
-![AWS](https://img.shields.io/badge/AWS-B45309?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1F2937?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-C2410C?style=for-the-badge&logo=gitlab&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=gnometerminal&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-B45309?style=for-the-badge&logo=amazonwebservices&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-1F2937?style=for-the-badge&logo=linux&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-C2410C?style=for-the-badge&logo=gitlab&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logoColor=white)
 
 **Design**<br>
-![Figma](https://img.shields.io/badge/Figma-1F2937?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-0E7490?style=for-the-badge&logo=canva&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-7C2D12?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-2A0A4A?style=for-the-badge&logo=adobepremierepro&logoColor=white) ![Lightroom](https://img.shields.io/badge/Lightroom-0B3A5B?style=for-the-badge&logo=adobelightroom&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-C2560A?style=for-the-badge&logo=blender&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=artstation&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-1F2937?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-0E7490?style=for-the-badge&logo=canva&logoColor=white) ![Photoshop](https://img.shields.io/badge/Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![Illustrator](https://img.shields.io/badge/Illustrator-7C2D12?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-2A0A4A?style=for-the-badge&logo=adobepremierepro&logoColor=white) ![Lightroom](https://img.shields.io/badge/Lightroom-0B3A5B?style=for-the-badge&logo=adobelightroom&logoColor=white) ![Blender](https://img.shields.io/badge/Blender-C2560A?style=for-the-badge&logo=blender&logoColor=white) ![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logoColor=white)
 
 ## HackerRank certifications
 
@@ -74,3 +78,5 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
   <a href="https://twitter.com/AryanKu31738501"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
   <a href="https://www.instagram.com/__ar.yy.an__"><img src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
+
+</div>
