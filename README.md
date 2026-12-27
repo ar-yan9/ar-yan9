@@ -19,6 +19,8 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
 
 | Project | What it does |
 |---|---|
+| PCAP Investigation Workbench | Python tool for sliding-window TCP port-scan detection in offline captures (research in progress) |
+| [SCT_CS_ALL](https://github.com/ar-yan9/SCT_CS_ALL) | Security tools in JavaScript and Python |
 | AgroScan | Drone agriculture detection web app |
 | Fire & Smoke Detection | HSV filter, ResNet18 and BiLSTM pipeline (in progress) |
 | Delivery Route Visualizer | Dijkstra variants on OpenStreetMap data |
