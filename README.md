@@ -15,7 +15,7 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
 
 ## Cybersecurity
 - **PCAP Investigation Workbench**: a Python tool for sliding-window TCP port-scan detection in offline captures, with research in progress
-- **[SCT_CS_ALL](https://github.com/ar-yan9/security-toolkit)**: a collection of security tools in JavaScript and Python
+- **[security-toolkit](https://github.com/ar-yan9/security-toolkit)**: a collection of security tools in JavaScript and Python
 - Cybersecurity internship at SkillCraft Technologies
 - Tata Cybersecurity Analyst job simulation (Forage, IAM focus)
 
@@ -27,7 +27,7 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
   </thead>
   <tbody>
     <tr><td align="center"><a href="https://github.com/ar-yan9/pcap-workbench">PCAP Investigation Workbench</a></td><td align="center">Python tool for sliding-window TCP port-scan detection in offline captures (research in progress)</td></tr>
-    <tr><td align="center"><a href="https://github.com/ar-yan9/security-toolkit">SCT_CS_ALL</a></td><td align="center">Security tools in JavaScript and Python</td></tr>
+    <tr><td align="center"><a href="https://github.com/ar-yan9/security-toolkit">security-toolkit</a></td><td align="center">Security tools in JavaScript and Python</td></tr>
     <tr><td align="center">AgroScan</td><td align="center">Drone agriculture detection web app</td></tr>
     <tr><td align="center">Fire &amp; Smoke Detection</td><td align="center">HSV filter, ResNet18 and BiLSTM pipeline (in progress)</td></tr>
     <tr><td align="center">Delivery Route Visualizer</td><td align="center">Dijkstra variants on OpenStreetMap data</td></tr>
