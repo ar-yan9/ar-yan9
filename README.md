@@ -14,16 +14,12 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
 [![Matrix SVG](https://raw.githubusercontent.com/rodrigograca31/rodrigograca31/master/matrix.svg)](https://www.youtube.com/watch?v=SDkAGkd4NLc)
 
 ## Cybersecurity
-<table align="center" border="0" frame="void" rules="none" cellpadding="0" cellspacing="0">
-  <tbody><tr><td align="left">
-    <ul>
-      <li><strong>PCAP Investigation Workbench</strong>: a Python tool for sliding-window TCP port-scan detection<br>in offline captures, with research in progress</li>
-      <li><strong><a href="https://github.com/ar-yan9/security-toolkit">security-toolkit</a></strong>: a collection of security tools<br>in JavaScript and Python</li>
-      <li>Cybersecurity internship at SkillCraft Technologies</li>
-      <li>Tata Cybersecurity Analyst job simulation (Forage, IAM focus)</li>
-    </ul>
-  </td></tr></tbody>
-</table>
+<p align="center">
+  • <strong>PCAP Investigation Workbench</strong>: a Python tool for sliding-window TCP port-scan detection in offline captures, with research in progress<br>
+  • <strong><a href="https://github.com/ar-yan9/security-toolkit">security-toolkit</a></strong>: a collection of security tools in JavaScript and Python<br>
+  • Cybersecurity internship at SkillCraft Technologies<br>
+  • Tata Cybersecurity Analyst job simulation (Forage, IAM focus)
+</p>
 
 ## Projects
 
