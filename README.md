@@ -21,14 +21,19 @@ I'm an MCA student in Bengaluru with a focus on **cybersecurity**, alongside AI/
 
 ## Projects
 
-| Project | What it does |
-|---|---|
-| [PCAP Investigation Workbench](https://github.com/ar-yan9/pcap-workbench) | Python tool for sliding-window TCP port-scan detection in offline captures (research in progress) |
-| [SCT_CS_ALL](https://github.com/ar-yan9/security-toolkit) | Security tools in JavaScript and Python |
-| AgroScan | Drone agriculture detection web app |
-| Fire & Smoke Detection | HSV filter, ResNet18 and BiLSTM pipeline (in progress) |
-| Delivery Route Visualizer | Dijkstra variants on OpenStreetMap data |
-| [n8n ETL Pipeline](https://github.com/ar-yan9/n8n-etl-pipeline) | CSV to JSON workflow |
+<table align="center" width="100%">
+  <thead>
+    <tr><th align="center">Project</th><th align="center">What it does</th></tr>
+  </thead>
+  <tbody>
+    <tr><td align="center"><a href="https://github.com/ar-yan9/pcap-workbench">PCAP Investigation Workbench</a></td><td align="center">Python tool for sliding-window TCP port-scan detection in offline captures (research in progress)</td></tr>
+    <tr><td align="center"><a href="https://github.com/ar-yan9/security-toolkit">SCT_CS_ALL</a></td><td align="center">Security tools in JavaScript and Python</td></tr>
+    <tr><td align="center">AgroScan</td><td align="center">Drone agriculture detection web app</td></tr>
+    <tr><td align="center">Fire &amp; Smoke Detection</td><td align="center">HSV filter, ResNet18 and BiLSTM pipeline (in progress)</td></tr>
+    <tr><td align="center">Delivery Route Visualizer</td><td align="center">Dijkstra variants on OpenStreetMap data</td></tr>
+    <tr><td align="center"><a href="https://github.com/ar-yan9/n8n-etl-pipeline">n8n ETL Pipeline</a></td><td align="center">CSV to JSON workflow</td></tr>
+  </tbody>
+</table>
 
 ## Tech stack
 
